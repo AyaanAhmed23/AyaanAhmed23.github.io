@@ -3,203 +3,374 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayaan Ahmed | Pharma Data Science & AI Executive Portfolio</title>
+    <title>Ayaan Ahmed | Pharma Data Science & AI Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Executive Navigation Bar -->
+    <!-- Sticky Navigation Bar -->
     <header>
         <div class="container header-flex">
-            <div class="logo-box">
-                <h1 class="logo-text">Ayaan Ahmed</h1>
-            </div>
+            <a href="#" class="brand-monogram">
+                <span class="monogram-circle">AA</span>
+                <span class="brand-name-nav">Ayaan Ahmed</span>
+            </a>
             <nav>
                 <ul>
-                    <li><a href="#about">Profile</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#coursework">Education</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
+            <a href="Ayaan Ahmed Resume 07_2026.docx (3).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Resume</a>
         </div>
     </header>
 
-    <!-- Hero Block -->
+    <!-- Hero Section (Two-Column Split with Stats) -->
     <section class="hero">
-        <div class="container hero-flex">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <p class="eyebrow">Pharma Tech · Data Science · AI/ML</p>
+                <h1 class="hero-name">Ayaan<br>Ahmed</h1>
+                <p class="hero-bio">
+                    Data Science & AI graduate student at Rutgers University combining technical analytics with cross-functional team leadership. Previously a Team Lead Extern at Bayer, translating machine learning research into actionable strategies for global pharma. Based in New Jersey.
+                </p>
 
-            <!-- Profile Image Holder -->
-            <div class="hero-image-container">
-                <img src="AyaanAhmed_Headshot01272026-1.jpg" alt="Ayaan Ahmed" class="profile-img">
-            </div>
+                <!-- 3-Card Quick Stats Row -->
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <span class="stat-value">Bayer via Rutgers MBS Externship Program</span>
+                        <span class="stat-label">Team Lead Extern</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">3.86</span>
+                        <span class="stat-label">GPA · Rutgers MBS</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">6</span>
+                        <span class="stat-label">Grad students led</span>
+                    </div>
+                </div>
 
-            <!-- Bio Frame -->
-            <div class="hero-text">
-                <span class="ldp-tag">Future Pharma Data Science and AI Leader</span>
-                <h2>Transforming Pharmaceutical Data Into Actionable Insights for Patients</h2>
-                <p>Data Science & AI Graduate Student at Rutgers University combining deep technical analytics with cross-functional team leadership. Experienced in translating complex machine learning research into actionable corporate strategies for global pharma.</p>
+                <!-- Availability Pill -->
+                <div class="availability-banner">
+                    <span class="status-dot"></span>
+                    <span>Seeking Full-Time LDPs & Analytics Roles</span>
+                </div>
+
                 <div class="hero-actions">
-                    <a href="Ayaan_Ahmed_Resume (8).docx" target="_blank" class="btn btn-primary">📄 Download Resume</a>
-                    <a href="https://www.linkedin.com/in/ayaanahmed7/" target="_blank" class="btn btn-primary">LinkedIn Profile</a>
+                    <a href="mailto:ahmed.ayaan0723@gmail.com" class="btn btn-primary">Email me</a>
+                    <a href="https://www.linkedin.com/in/ayaanahmed7/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+                    <a href="Ayaan Ahmed Resume 07_2026.docx (3).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Resume (PDF)</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="profile-frame">
+                    <img src="AyaanAhmed_Headshot01272026-1.jpg" alt="Ayaan Ahmed" class="profile-img">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Core Skills Block -->
-    <section id="about" class="skills-section">
-        <div class="container">
-            <div class="skills-grid">
-                <span class="skill-badge">🐍 Python</span>
-                <span class="skill-badge">🛢️ SQL / MS SQL Server</span>
-                <span class="skill-badge">📊 Tableau</span>
-                <span class="skill-badge">📈 R </span>
-                <span class="skill-badge">⚙️ Data ETL</span>
-                <span class="skill-badge">🧠 ML Fundamentals</span>
-                <span class="skill-badge">🔬 Competitive Intelligence</span>
-                <span class="skill-badge">👔 Team Management</span>
-            </div>
+    <!-- Core Skills Ticker Strip -->
+    <div class="skills-ticker">
+        <div class="container ticker-flex">
+            <span>Python</span>
+            <span class="dot">•</span>
+            <span>SQL / MS SQL Server</span>
+            <span class="dot">•</span>
+            <span>Tableau</span>
+            <span class="dot">•</span>
+            <span>R Language</span>
+            <span class="dot">•</span>
+            <span>Data ETL</span>
+            <span class="dot">•</span>
+            <span>ML Fundamentals</span>
+            <span class="dot">•</span>
+            <span>Competitive Intelligence</span>
+            <span class="dot">•</span>
+            <span>Team Management</span>
         </div>
-    </section>
+    </div>
 
-    <!-- Professional Experience Section -->
-    <section id="experience" class="section-padding dark-accent-bg">
+    <!-- About Section -->
+    <section id="about" class="section-padding">
         <div class="container">
-            <h2 class="section-title text-white">Professional Experience</h2>
-            
-            <!-- Bayer Work Card -->
-            <div class="timeline-card">
-                <div class="card-branding-row">
-                    <div class="brand-title-inline">
-                        <img src="image.jpg" alt="Bayer Logo" class="inline-logo-img">
-                        <span class="brand-text">Bayer via Rutgers MBS Externship Exchange Program</span>
-                    </div>
-                    <span class="date-tag">Jan 2026 – May 2026</span>
-                </div>
-                <div class="timeline-card-header">
-                    <h3>Team Lead Analytics Extern — Competitive Intelligence & AI Early Drug Discovery</h3>
-                <ul class="bullet-points">
-                    <li>Led a cross-functional team of 6 graduate students over a 4-month analytics engagement, owning end-to-end execution and milestone alignment.</li>
-                    <li>Evaluated AI/ML models & multi-omics integration strategies within early-stage drug discovery pipelines to map competitive landscape layouts.</li>
-                    <li>Conducted research-driven analysis of AI-enabled drug discovery platforms to identify emerging predictive modeling methodologies in preclinical research.</li>
-                    <li>Presented weekly data findings to corporate Bayer mentors, translating intricate technical metrics into business-focused strategic recommendations.</li>
-                </ul>
-            </div>
-        </div>
-
-            <!-- LeMoyne Work Card -->
-            <div class="timeline-card">
-                <div class="card-branding-row">
-                    <div class="brand-title-inline">
-                        <img src="image (3).jpg" alt="LeMoyne-Owen College Logo" class="inline-logo-img">
-                        <span class="brand-text">LeMoyne-Owen College</span>
-                    </div>
-                    <span class="date-tag">Aug 2025 – Jan 2026</span>
-                </div>
-                <div class="timeline-card-header">
-                    <h3>Junior Data Analyst</h3>
-                <ul class="bullet-points">
-                    <li>Maintained backend ETL workflows across internal data pipelines while monitoring systems for operational integrity.</li>
-                    <li>Queried, manipulated, and validated highly critical operational datasets utilizing MS SQL Server Management Studio for comprehensive data quality checks.</li>
-                    <li>Built automated file transfers by integrating WinSCP-based secure SFTP processes into daily data operational routines.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Bento-Grid Layout Academic Specialization Section -->
-    <section id="coursework" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">Education & Relevant Coursework</h2>
-            <div class="bento-education">
-                <div class="bento-main-edu">
-                    <div class="edu-flex-header">
-                        <div class="brand-title-inline">
-                            <img src="image (1).jpg" alt="Rutgers University Logo" class="inline-logo-img">
-                            <span class="brand-text text-dark">Rutgers University - New Brunswick</span>
-                        </div>
-                        <span class="gpa-badge">GPA: 3.86 / 4.0</span>
-                    </div>
-                    <p class="degree-main">Master of Business & Science, Analytics: Data Science and AI</p>
-                    <p class="degree-sub">Bachelor of Arts in Information Technology and Informatics | Minor: Data Science</p>
-                </div>
-                
-                <div class="bento-grid-coursework">
-                    <div class="course-bento-card">
-                        <h4>📦 Database Warehousing & Management</h4>
-                        <p>Architecting dimensional schemas, structuring relational layouts, and performance tuning.</p>
-                    </div>
-                    <div class="course-bento-card">
-                        <h4>☁️ Cloud & Big Data Systems</h4>
-                        <p>Evaluating scalable storage compute networks and high-velocity ingestion strategies.</p>
-                    </div>
-                    <div class="course-bento-card">
-                        <h4>📊 Data Visualization</h4>
-                        <p>Translating analytical matrix trends into business intelligence interfaces via Tableau dashboards.</p>
-                    </div>
-                    <div class="course-bento-card">
-                        <h4>🔒 Information Security & OOP</h4>
-                        <p>Applying modern access control logic, protecting pipelines, and clean object-oriented code.</p>
-                    </div>
+            <p class="eyebrow">Who I am</p>
+            <h2 class="section-title">A little about me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I earned my Bachelor of Arts in Information Technology and Informatics with a minor in Data Science at Rutgers University – New Brunswick, where I am now completing my Master of Business & Science (MBS) in Analytics: Data Science and AI.</p>
+                    <p>Through the Rutgers MBS Externship Exchange Program, I served as Team Lead for a 6-person engagement with Bayer, evaluating AI/ML models and multi-omics integration strategies in early-stage drug discovery. I’m focused on helping people through technology by bridging technical data pipelines with corporate healthcare strategy.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Technical Projects Execution Block -->
-    <section id="projects" class="section-padding dark-accent-bg">
+    <!-- Featured Projects Section (Numbered 01, 02) -->
+    <section id="projects" class="section-padding alt-surface">
         <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="project-split-grid">
-                
-                <!-- Project 1: UUFA NJ -->
-                <div class="project-box">
-                    <div class="card-branding-row">
+            <p class="eyebrow">Work</p>
+            <h2 class="section-title">Things I've built</h2>
+
+            <div class="projects-list">
+                <!-- Project 01 -->
+                <article class="project-card">
+                    <div class="project-meta">
+                        <span class="project-num">01</span>
                         <div class="brand-title-inline">
                             <img src="image (2).jpg" alt="UUFA NJ Logo" class="inline-logo-img">
-                            <span class="brand-text text-dark">UUFA-NJ via Rutgers MBS Externship Exchange Program</span>
+                            <span class="brand-sub">UUFA-NJ via Rutgers MBS Externship</span>
                         </div>
-                        <span class="tech-tag">SQL / Python / ETL</span>
                     </div>
                     <h3>Database Redesign Extern</h3>
                     <p>Collaborated within a 4-member agile engineering group to build structural data tools processing New Jersey public safety tracking inputs. Engineered highly normalized SQL database schemas, constructed a robust Python cleaning ETL pipeline, and wired the backend infrastructure to an active functional web application framework.</p>
-                    <a href="https://1reubent.github.io/uof-webapp/" target="_blank" rel="noopener noreferrer" class="text-anchor-link">View Live Web Application →</a>
-                </div>
+                    <div class="tag-row">
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">ETL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://1reubent.github.io/uof-webapp/" target="_blank" rel="noopener noreferrer" class="text-anchor-link">View live web app →</a>
+                    </div>
+                </article>
 
-                <!-- Project 2: NFL ETL Engine -->
-                <div class="project-box">
-                    <div class="card-branding-row">
-                        <div class="brand-title-inline">
-                            <span class="brand-text text-dark"> NFL ETL Analytics Engine</span>
-                        </div>
-                        <span class="tech-tag">Python / R / ETL</span>
+                <!-- Project 02 -->
+                <article class="project-card">
+                    <div class="project-meta">
+                        <span class="project-num">02</span>
+                        <span class="brand-sub">Independent Engineering Project</span>
                     </div>
                     <h3>Automated Data ETL Pipeline Engine</h3>
                     <p>Designed a standalone programmatic pipeline utilizing Python script layers to ingest, parse, and structure messy athletic database files. Calculated granular average performance outcomes across complex player history sets and generated structured visual intelligence maps using Matplotlib matrices.</p>
+                    <div class="tag-row">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Matplotlib</span>
+                        <span class="tech-tag">Data Cleaning</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Vertical Timeline + Next Stop Card) -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <p class="eyebrow">Career</p>
+            <h2 class="section-title">Where I've worked</h2>
+
+            <!-- Next Stop Banner Card -->
+            <div class="next-stop-card">
+                <div>
+                    <span class="next-stop-label">Next stop</span>
+                    <h3>Your team — Full-Time LDP / Analytics</h3>
+                    <p>New Jersey / US. Pharmaceutical Leadership Development Programs, corporate healthcare analytics, and commercial technology strategy.</p>
+                </div>
+                <a href="#contact" class="btn btn-primary">Get in touch</a>
+            </div>
+
+            <div class="timeline">
+                <!-- Bayer -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="brand-title-inline">
+                            <img src="image.jpg" alt="Bayer Logo" class="inline-logo-img">
+                            <div>
+                                <span class="brand-text">Bayer</span>
+                                <span class="role-sub">via Rutgers MBS Externship Exchange Program</span>
+                            </div>
+                        </div>
+                        <span class="date-tag">Jan 2026 – May 2026</span>
+                    </div>
+                    <h4>Team Lead Analytics Extern — Competitive Intelligence & AI Early Drug Discovery</h4>
+                    <ul class="bullet-points">
+                        <li>Led a cross-functional team of 6 graduate students over a 4-month analytics engagement, owning end-to-end execution and milestone alignment.</li>
+                        <li>Evaluated AI/ML models & multi-omics integration strategies within early-stage drug discovery pipelines to map competitive landscape layouts.</li>
+                        <li>Conducted research-driven analysis of AI-enabled drug discovery platforms to identify emerging predictive modeling methodologies in preclinical research.</li>
+                        <li>Presented weekly data findings to corporate Bayer mentors, translating intricate technical metrics into business-focused strategic recommendations.</li>
+                    </ul>
+                </div>
+
+                <!-- LeMoyne-Owen -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="brand-title-inline">
+                            <img src="image (3).jpg" alt="LeMoyne-Owen College Logo" class="inline-logo-img">
+                            <div>
+                                <span class="brand-text">LeMoyne-Owen College</span>
+                            </div>
+                        </div>
+                        <span class="date-tag">Aug 2025 – Jan 2026</span>
+                    </div>
+                    <h4>Junior Data Analyst</h4>
+                    <ul class="bullet-points">
+                        <li>Maintained backend ETL workflows across internal data pipelines while monitoring systems for operational integrity.</li>
+                        <li>Queried, manipulated, and validated highly critical operational datasets utilizing MS SQL Server Management Studio for comprehensive data quality checks.</li>
+                        <li>Built automated file transfers by integrating WinSCP-based secure SFTP processes into daily data operational routines.</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- LDP Action / Contact Section -->
-    <section id="contact" class="contact">
+    <!-- Education Section -->
+    <section id="education" class="section-padding alt-surface">
         <div class="container">
-            <h2>Let's Innovate Together</h2>
-            <p>I am seeking full-time opportunities within Pharmaceutical Leadership Development Programs (LDPs), corporate healthcare analytics teams, and commercial technology strategy cohorts.</p>
-            <p class="contact-info">📍 New Jersey, USA | 📞 (973)-945-0073 | ✉️ ahmed.ayaan0723@gmail.com</p>
-            
-            <div class="contact-links">
-                <a href="mailto:ahmed.ayaan0723@gmail.com" class="btn btn-primary">Email Direct</a>
-                <a href="https://www.linkedin.com/in/ayaanahmed7/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn Profile</a>
+            <p class="eyebrow">Learning</p>
+            <h2 class="section-title">Where I studied</h2>
+
+            <div class="edu-main-card">
+                <div class="edu-flex-header">
+                    <div class="brand-title-inline">
+                        <img src="image (1).jpg" alt="Rutgers University Logo" class="inline-logo-img">
+                        <span class="brand-text">Rutgers University – New Brunswick</span>
+                    </div>
+                    <span class="gpa-badge">GPA 3.86 / 4.0</span>
+                </div>
+                <p class="degree-main">Master of Business & Science, Analytics: Data Science and AI</p>
+                <p class="degree-sub">Bachelor of Arts in Information Technology and Informatics | Minor: Data Science</p>
+            </div>
+
+            <h3 class="sub-heading">Key coursework</h3>
+            <div class="coursework-grid">
+                <div class="course-card">
+                    <h4>📦 Database Warehousing & Management</h4>
+                    <p>Architecting dimensional schemas, structuring relational layouts, and performance tuning.</p>
+                </div>
+                <div class="course-card">
+                    <h4>☁️ Cloud & Big Data Systems</h4>
+                    <p>Evaluating scalable storage compute networks and high-velocity ingestion strategies.</p>
+                </div>
+                <div class="course-card">
+                    <h4>📊 Data Visualization</h4>
+                    <p>Translating analytical matrix trends into visual interfaces via Tableau dashboards.</p>
+                </div>
+                <div class="course-card">
+                    <h4>🔒 Information Security & OOP</h4>
+                    <p>Applying modern access control logic, protecting pipelines, and clean object-oriented code.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
+    <!-- Skills Board Section -->
+    <section id="skills" class="section-padding">
         <div class="container">
+            <p class="eyebrow">Toolkit</p>
+            <h2 class="section-title">Skills on the board</h2>
+
+            <div class="skills-board-grid">
+                <div class="skill-group">
+                    <h4>Languages</h4>
+                    <div class="tag-row">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">R Language</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Data & Analytics</h4>
+                    <div class="tag-row">
+                        <span class="tech-tag">Tableau</span>
+                        <span class="tech-tag">Data ETL</span>
+                        <span class="tech-tag">Matplotlib</span>
+                        <span class="tech-tag">Competitive Intelligence</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>AI & Databases</h4>
+                    <div class="tag-row">
+                        <span class="tech-tag">ML Fundamentals</span>
+                        <span class="tech-tag">MS SQL Server</span>
+                        <span class="tech-tag">WinSCP / SFTP</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Leadership</h4>
+                    <div class="tag-row">
+                        <span class="tech-tag">Team Management</span>
+                        <span class="tech-tag">Stakeholder Presentations</span>
+                        <span class="tech-tag">Agile Collaboration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Two-Column Split) -->
+    <section id="contact" class="section-padding alt-surface">
+        <div class="container">
+            <p class="eyebrow">Get in touch</p>
+            <h2 class="section-title">Let's connect</h2>
+
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:ahmed.ayaan0723@gmail.com" class="contact-email">ahmed.ayaan0723@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone & Location</span>
+                        <p>(973) 945-0073 · New Jersey, USA</p>
+                    </div>
+                    <div class="hero-actions" style="margin-top: 1.5rem;">
+                        <a href="mailto:ahmed.ayaan0723@gmail.com" class="btn btn-primary">Email Direct</a>
+                        <a href="https://www.linkedin.com/in/ayaanahmed7/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+                        <a href="Ayaan Ahmed Resume 07_2026.docx (3).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Resume (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="looking-for-card">
+                    <h3>What I'm looking for</h3>
+                    <div class="lf-row">
+                        <span class="lf-label">Roles</span>
+                        <p>Full-time Pharmaceutical Leadership Development Programs (LDPs), corporate healthcare analytics, and commercial tech strategy.</p>
+                    </div>
+                    <div class="lf-row">
+                        <span class="lf-label">Where</span>
+                        <p>New Jersey & US-based opportunities.</p>
+                    </div>
+                    <div class="lf-row">
+                        <span class="lf-label">How</span>
+                        <p>In person, hybrid, or remote.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-Column Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="brand-name-nav">Ayaan Ahmed</span>
+                <p>Data Science & AI graduate student at Rutgers University focused on pharma tech and healthcare analytics.</p>
+            </div>
+            <div class="footer-col">
+                <h4>On this page</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Elsewhere</h4>
+                <ul>
+                    <li><a href="https://www.linkedin.com/in/ayaanahmed7/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="Ayaan Ahmed Resume 07_2026.docx (3).pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a></li>
+                    <li><a href="mailto:ahmed.ayaan0723@gmail.com">Email</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
             <p>&copy; 2026 Ayaan Ahmed | Rutgers Master of Business & Science Portfolio. Built via GitHub Pages.</p>
         </div>
     </footer>
